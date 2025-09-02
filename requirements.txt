@@ -1,0 +1,6 @@
+streamlit
+ollama
+psutil
+pydantic
+notebook
+jupyterlab
